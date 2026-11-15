@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "Задачи появляются на том сайте, где вы их выполняете. Мягкое напоминание, зачем вы пришли. Приватно, без аккаунта."
+  },
+  "tabHere": {
+    "message": "Здесь"
+  },
+  "tabEverywhere": {
+    "message": "Везде"
+  },
+  "inputPlaceholder": {
+    "message": "Зачем вы сюда пришли?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@сайт и задача, например @github проверить PR"
+  },
+  "emptyHere": {
+    "message": "Здесь ничего не ждёт. Приятного просмотра."
+  },
+  "allDoneHere": {
+    "message": "Здесь всё готово. Отличная работа."
+  },
+  "emptyEverywhere": {
+    "message": "Задач нигде нет. Голова свободна."
+  },
+  "noSite": {
+    "message": "На этой странице нельзя хранить задачи. Вот все остальные."
+  },
+  "doneToday": {
+    "message": "Сделано сегодня"
+  },
+  "tuckedAway": {
+    "message": "Не сегодня"
+  },
+  "actAdd": {
+    "message": "Добавить"
+  },
+  "actFirst": {
+    "message": "Сначала это"
+  },
+  "actLater": {
+    "message": "Не сегодня"
+  },
+  "actBringBack": {
+    "message": "Вернуть"
+  },
+  "actDelete": {
+    "message": "Убрать"
+  },
+  "actEdit": {
+    "message": "Изменить"
+  },
+  "actOpenSite": {
+    "message": "Открыть $1"
+  },
+  "toastRemoved": {
+    "message": "Убрано."
+  },
+  "toastLater": {
+    "message": "Отложено до завтра."
+  },
+  "toastSavedFor": {
+    "message": "Сохранено для $1."
+  },
+  "undo": {
+    "message": "Отменить"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "setWhisper": {
+    "message": "Напоминать при входе"
+  },
+  "setWhisperHelp": {
+    "message": "Небольшая карточка покажет задачи при открытии сайта. Она никогда не читает страницу."
+  },
+  "mutedOn": {
+    "message": "Без напоминаний:"
+  },
+  "setSync": {
+    "message": "Синхронизация с Google Диском"
+  },
+  "setSyncHelp": {
+    "message": "Хранится в скрытой папке, доступной только этому расширению."
+  },
+  "syncOff": {
+    "message": "Сохранено на этом устройстве"
+  },
+  "syncOn": {
+    "message": "Синхронизировано"
+  },
+  "syncing": {
+    "message": "Синхронизация…"
+  },
+  "syncOffline": {
+    "message": "Нет сети. Синхронизируем позже."
+  },
+  "syncError": {
+    "message": "Синхронизация приостановлена. Задачи в безопасности."
+  },
+  "setTheme": {
+    "message": "Тема"
+  },
+  "themeAuto": {
+    "message": "Авто"
+  },
+  "themeLight": {
+    "message": "Светлая"
+  },
+  "themeDark": {
+    "message": "Тёмная"
+  },
+  "setTextSize": {
+    "message": "Размер текста"
+  },
+  "setData": {
+    "message": "Ваши данные"
+  },
+  "exportData": {
+    "message": "Экспорт"
+  },
+  "importData": {
+    "message": "Импорт"
+  },
+  "importDone": {
+    "message": "Импортировано."
+  },
+  "importBad": {
+    "message": "Не удалось прочитать файл."
+  },
+  "privacyNote": {
+    "message": "Без аккаунта. Без слежки. Задачи остаются у вас."
+  },
+  "shortcutHint": {
+    "message": "Открыть: $1"
+  },
+  "whisperTitle": {
+    "message": "Вы пришли сюда, чтобы"
+  },
+  "whisperMore": {
+    "message": "ещё $1"
+  },
+  "whisperGotIt": {
+    "message": "Понятно"
+  },
+  "whisperMute": {
+    "message": "Не на этом сайте"
+  },
+  "ctxRemember": {
+    "message": "Запомнить «%s» для этого сайта"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "タスクは、それを行うサイトで表示されます。なぜここに来たのかをそっと思い出させます。アカウント不要でプライベート。"
+  },
+  "tabHere": {
+    "message": "ここ"
+  },
+  "tabEverywhere": {
+    "message": "すべて"
+  },
+  "inputPlaceholder": {
+    "message": "ここで何をしますか？"
+  },
+  "inputPlaceholderAll": {
+    "message": "@サイト とタスク（例：@github PRを確認）"
+  },
+  "emptyHere": {
+    "message": "ここにやることはありません。ゆっくりどうぞ。"
+  },
+  "allDoneHere": {
+    "message": "ここは全部完了。おつかれさま。"
+  },
+  "emptyEverywhere": {
+    "message": "どこにもタスクはありません。すっきり。"
+  },
+  "noSite": {
+    "message": "このページにはタスクを保存できません。ほかのタスクはこちら。"
+  },
+  "doneToday": {
+    "message": "今日完了"
+  },
+  "tuckedAway": {
+    "message": "今日はしない"
+  },
+  "actAdd": {
+    "message": "追加"
+  },
+  "actFirst": {
+    "message": "これを最初に"
+  },
+  "actLater": {
+    "message": "今日はしない"
+  },
+  "actBringBack": {
+    "message": "戻す"
+  },
+  "actDelete": {
+    "message": "削除"
+  },
+  "actEdit": {
+    "message": "編集"
+  },
+  "actOpenSite": {
+    "message": "$1 を開く"
+  },
+  "toastRemoved": {
+    "message": "削除しました。"
+  },
+  "toastLater": {
+    "message": "明日までしまっておきます。"
+  },
+  "toastSavedFor": {
+    "message": "$1 に保存しました。"
+  },
+  "undo": {
+    "message": "元に戻す"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "setWhisper": {
+    "message": "サイトを開いたら知らせる"
+  },
+  "setWhisperHelp": {
+    "message": "サイトを開くと小さなカードでタスクを表示します。ページの内容は読み取りません。"
+  },
+  "mutedOn": {
+    "message": "通知しないサイト："
+  },
+  "setSync": {
+    "message": "Google ドライブと同期"
+  },
+  "setSyncHelp": {
+    "message": "この拡張機能だけが開ける非表示フォルダに保存されます。"
+  },
+  "syncOff": {
+    "message": "この端末に保存"
+  },
+  "syncOn": {
+    "message": "同期済み"
+  },
+  "syncing": {
+    "message": "同期中…"
+  },
+  "syncOffline": {
+    "message": "オフライン。接続後に同期します。"
+  },
+  "syncError": {
+    "message": "同期を一時停止中。タスクはこの端末に安全に残っています。"
+  },
+  "setTheme": {
+    "message": "テーマ"
+  },
+  "themeAuto": {
+    "message": "自動"
+  },
+  "themeLight": {
+    "message": "ライト"
+  },
+  "themeDark": {
+    "message": "ダーク"
+  },
+  "setTextSize": {
+    "message": "文字サイズ"
+  },
+  "setData": {
+    "message": "データ"
+  },
+  "exportData": {
+    "message": "書き出し"
+  },
+  "importData": {
+    "message": "読み込み"
+  },
+  "importDone": {
+    "message": "読み込みました。"
+  },
+  "importBad": {
+    "message": "そのファイルを読み込めませんでした。"
+  },
+  "privacyNote": {
+    "message": "アカウント不要。追跡なし。タスクはあなたの手元に。"
+  },
+  "shortcutHint": {
+    "message": "$1 で開く"
+  },
+  "whisperTitle": {
+    "message": "ここに来た目的"
+  },
+  "whisperMore": {
+    "message": "ほか $1 件"
+  },
+  "whisperGotIt": {
+    "message": "了解"
+  },
+  "whisperMute": {
+    "message": "このサイトでは表示しない"
+  },
+  "ctxRemember": {
+    "message": "このサイトのタスクに「%s」を追加"
+  }
+}

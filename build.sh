@@ -1,28 +1,21 @@
 #!/bin/bash
-set -e
+set -euo pipefail
+cd "$(dirname "$0")"
 
 VERSION=$(jq -r '.version' manifest.prod.json)
-OUT="dist/todays-tasks-v${VERSION}.zip"
+OUT="$PWD/dist/todays-tasks-v${VERSION}.zip"
+STAGE=$(mktemp -d)
+trap 'rm -rf "$STAGE"' EXIT
 
-mkdir -p dist
+npm test --silent
 
-# Swap in prod manifest
-cp manifest.json manifest.dev.json.bak
-cp manifest.prod.json manifest.json
+mkdir -p dist "$STAGE/src/images"
+cp manifest.prod.json "$STAGE/manifest.json"
+cp -R _locales "$STAGE/"
+cp -R src/background.js src/core src/content src/popup "$STAGE/src/"
+cp src/images/icon16.png src/images/icon48.png src/images/icon128.png "$STAGE/src/images/"
+find "$STAGE" -name .DS_Store -delete
 
-# Package
-zip -r "$OUT" . \
-  --exclude "*.git*" \
-  --exclude "*.DS_Store" \
-  --exclude "dist/*" \
-  --exclude "*.bak" \
-  --exclude "manifest.prod.json" \
-  --exclude "manifest.dev.json.bak" \
-  --exclude "build.sh" \
-  --exclude "*.pem"
-
-# Restore dev manifest
-cp manifest.dev.json.bak manifest.json
-rm manifest.dev.json.bak
-
-echo "Built: $OUT"
+rm -f "$OUT"
+(cd "$STAGE" && zip -qr "$OUT" .)
+echo "Built: dist/$(basename "$OUT")"

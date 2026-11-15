@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "Your to-dos appear on the site where you do them. A gentle reminder of why you came. Private, no account."
+  },
+  "tabHere": {
+    "message": "Here"
+  },
+  "tabEverywhere": {
+    "message": "Everywhere"
+  },
+  "inputPlaceholder": {
+    "message": "What did you come here to do?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@site and a task, e.g. @github review PR"
+  },
+  "emptyHere": {
+    "message": "Nothing waiting here. Enjoy the page."
+  },
+  "allDoneHere": {
+    "message": "All done here. Nicely handled."
+  },
+  "emptyEverywhere": {
+    "message": "No tasks anywhere. A clear head."
+  },
+  "noSite": {
+    "message": "This page can't hold tasks. Here is everything else."
+  },
+  "doneToday": {
+    "message": "Done today"
+  },
+  "tuckedAway": {
+    "message": "Not today"
+  },
+  "actAdd": {
+    "message": "Add"
+  },
+  "actFirst": {
+    "message": "Do this first"
+  },
+  "actLater": {
+    "message": "Not today"
+  },
+  "actBringBack": {
+    "message": "Bring back"
+  },
+  "actDelete": {
+    "message": "Remove"
+  },
+  "actEdit": {
+    "message": "Edit"
+  },
+  "actOpenSite": {
+    "message": "Open $1"
+  },
+  "toastRemoved": {
+    "message": "Removed."
+  },
+  "toastLater": {
+    "message": "Tucked away until tomorrow."
+  },
+  "toastSavedFor": {
+    "message": "Saved for $1."
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "setWhisper": {
+    "message": "Remind me when I arrive"
+  },
+  "setWhisperHelp": {
+    "message": "A small card shows your tasks when you open a site. It never reads the page."
+  },
+  "mutedOn": {
+    "message": "Quiet on:"
+  },
+  "setSync": {
+    "message": "Sync with Google Drive"
+  },
+  "setSyncHelp": {
+    "message": "Kept in a hidden folder only this extension can open."
+  },
+  "syncOff": {
+    "message": "Saved on this device"
+  },
+  "syncOn": {
+    "message": "Synced"
+  },
+  "syncing": {
+    "message": "Syncing…"
+  },
+  "syncOffline": {
+    "message": "Offline. Will sync when you're back."
+  },
+  "syncError": {
+    "message": "Sync paused. Your tasks are safe here."
+  },
+  "setTheme": {
+    "message": "Theme"
+  },
+  "themeAuto": {
+    "message": "Auto"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "setTextSize": {
+    "message": "Text size"
+  },
+  "setData": {
+    "message": "Your data"
+  },
+  "exportData": {
+    "message": "Export"
+  },
+  "importData": {
+    "message": "Import"
+  },
+  "importDone": {
+    "message": "Imported."
+  },
+  "importBad": {
+    "message": "That file could not be read."
+  },
+  "privacyNote": {
+    "message": "No account. No tracking. Your tasks stay with you."
+  },
+  "shortcutHint": {
+    "message": "Open with $1"
+  },
+  "whisperTitle": {
+    "message": "You came here for"
+  },
+  "whisperMore": {
+    "message": "+$1 more"
+  },
+  "whisperGotIt": {
+    "message": "Got it"
+  },
+  "whisperMute": {
+    "message": "Not on this site"
+  },
+  "ctxRemember": {
+    "message": "Remember “%s” for this site"
+  }
+}

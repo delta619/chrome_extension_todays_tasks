@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "待办事项会出现在你要处理它的网站上，轻轻提醒你为何而来。私密，无需账号。"
+  },
+  "tabHere": {
+    "message": "此处"
+  },
+  "tabEverywhere": {
+    "message": "全部"
+  },
+  "inputPlaceholder": {
+    "message": "你来这里要做什么？"
+  },
+  "inputPlaceholderAll": {
+    "message": "@网站 加任务，例如 @github 审查 PR"
+  },
+  "emptyHere": {
+    "message": "这里没有待办。安心浏览吧。"
+  },
+  "allDoneHere": {
+    "message": "这里都完成了，做得好。"
+  },
+  "emptyEverywhere": {
+    "message": "哪里都没有任务，一身轻松。"
+  },
+  "noSite": {
+    "message": "此页面无法保存任务。这里是其他所有任务。"
+  },
+  "doneToday": {
+    "message": "今日已完成"
+  },
+  "tuckedAway": {
+    "message": "今天不做"
+  },
+  "actAdd": {
+    "message": "添加"
+  },
+  "actFirst": {
+    "message": "先做这个"
+  },
+  "actLater": {
+    "message": "今天不做"
+  },
+  "actBringBack": {
+    "message": "恢复"
+  },
+  "actDelete": {
+    "message": "移除"
+  },
+  "actEdit": {
+    "message": "编辑"
+  },
+  "actOpenSite": {
+    "message": "打开 $1"
+  },
+  "toastRemoved": {
+    "message": "已移除。"
+  },
+  "toastLater": {
+    "message": "已搁置到明天。"
+  },
+  "toastSavedFor": {
+    "message": "已保存到 $1。"
+  },
+  "undo": {
+    "message": "撤销"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "setWhisper": {
+    "message": "到达网站时提醒我"
+  },
+  "setWhisperHelp": {
+    "message": "打开网站时，一张小卡片会显示你的任务。它绝不读取页面内容。"
+  },
+  "mutedOn": {
+    "message": "已静音："
+  },
+  "setSync": {
+    "message": "与 Google 云端硬盘同步"
+  },
+  "setSyncHelp": {
+    "message": "保存在只有此扩展程序能打开的隐藏文件夹中。"
+  },
+  "syncOff": {
+    "message": "保存在此设备上"
+  },
+  "syncOn": {
+    "message": "已同步"
+  },
+  "syncing": {
+    "message": "正在同步…"
+  },
+  "syncOffline": {
+    "message": "离线。恢复联网后同步。"
+  },
+  "syncError": {
+    "message": "同步已暂停。你的任务在这里很安全。"
+  },
+  "setTheme": {
+    "message": "主题"
+  },
+  "themeAuto": {
+    "message": "自动"
+  },
+  "themeLight": {
+    "message": "浅色"
+  },
+  "themeDark": {
+    "message": "深色"
+  },
+  "setTextSize": {
+    "message": "文字大小"
+  },
+  "setData": {
+    "message": "你的数据"
+  },
+  "exportData": {
+    "message": "导出"
+  },
+  "importData": {
+    "message": "导入"
+  },
+  "importDone": {
+    "message": "已导入。"
+  },
+  "importBad": {
+    "message": "无法读取该文件。"
+  },
+  "privacyNote": {
+    "message": "无需账号，没有跟踪。你的任务只属于你。"
+  },
+  "shortcutHint": {
+    "message": "按 $1 打开"
+  },
+  "whisperTitle": {
+    "message": "你来这里是为了"
+  },
+  "whisperMore": {
+    "message": "还有 $1 项"
+  },
+  "whisperGotIt": {
+    "message": "知道了"
+  },
+  "whisperMute": {
+    "message": "此网站不再提醒"
+  },
+  "ctxRemember": {
+    "message": "为此网站记下“%s”"
+  }
+}

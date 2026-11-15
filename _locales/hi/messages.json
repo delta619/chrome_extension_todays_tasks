@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "आपके काम उसी साइट पर दिखते हैं जहाँ आप उन्हें करते हैं। एक नरम याद कि आप यहाँ क्यों आए थे। निजी, बिना खाते के।"
+  },
+  "tabHere": {
+    "message": "यहाँ"
+  },
+  "tabEverywhere": {
+    "message": "सब जगह"
+  },
+  "inputPlaceholder": {
+    "message": "आप यहाँ क्या करने आए थे?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@साइट और काम, जैसे @github PR देखना"
+  },
+  "emptyHere": {
+    "message": "यहाँ कुछ बाकी नहीं। पेज का आनंद लें।"
+  },
+  "allDoneHere": {
+    "message": "यहाँ सब हो गया। बहुत बढ़िया।"
+  },
+  "emptyEverywhere": {
+    "message": "कहीं कोई काम नहीं। मन हल्का।"
+  },
+  "noSite": {
+    "message": "इस पेज पर काम नहीं रखे जा सकते। बाकी सब यहाँ है।"
+  },
+  "doneToday": {
+    "message": "आज पूरे हुए"
+  },
+  "tuckedAway": {
+    "message": "आज नहीं"
+  },
+  "actAdd": {
+    "message": "जोड़ें"
+  },
+  "actFirst": {
+    "message": "इसे पहले करें"
+  },
+  "actLater": {
+    "message": "आज नहीं"
+  },
+  "actBringBack": {
+    "message": "वापस लाएँ"
+  },
+  "actDelete": {
+    "message": "हटाएँ"
+  },
+  "actEdit": {
+    "message": "बदलें"
+  },
+  "actOpenSite": {
+    "message": "$1 खोलें"
+  },
+  "toastRemoved": {
+    "message": "हटा दिया।"
+  },
+  "toastLater": {
+    "message": "कल तक के लिए रख दिया।"
+  },
+  "toastSavedFor": {
+    "message": "$1 के लिए सहेजा गया।"
+  },
+  "undo": {
+    "message": "वापस लें"
+  },
+  "settings": {
+    "message": "सेटिंग"
+  },
+  "back": {
+    "message": "वापस"
+  },
+  "setWhisper": {
+    "message": "पहुँचने पर याद दिलाएँ"
+  },
+  "setWhisperHelp": {
+    "message": "साइट खोलने पर एक छोटा कार्ड आपके काम दिखाता है। यह पेज को कभी नहीं पढ़ता।"
+  },
+  "mutedOn": {
+    "message": "यहाँ शांत:"
+  },
+  "setSync": {
+    "message": "Google Drive से सिंक करें"
+  },
+  "setSyncHelp": {
+    "message": "एक छिपे फ़ोल्डर में रहता है जिसे सिर्फ़ यह एक्सटेंशन खोल सकता है।"
+  },
+  "syncOff": {
+    "message": "इस डिवाइस पर सहेजा गया"
+  },
+  "syncOn": {
+    "message": "सिंक हो गया"
+  },
+  "syncing": {
+    "message": "सिंक हो रहा है…"
+  },
+  "syncOffline": {
+    "message": "ऑफ़लाइन। वापस आने पर सिंक होगा।"
+  },
+  "syncError": {
+    "message": "सिंक रुका है। आपके काम यहाँ सुरक्षित हैं।"
+  },
+  "setTheme": {
+    "message": "थीम"
+  },
+  "themeAuto": {
+    "message": "ऑटो"
+  },
+  "themeLight": {
+    "message": "हल्का"
+  },
+  "themeDark": {
+    "message": "गहरा"
+  },
+  "setTextSize": {
+    "message": "अक्षर का आकार"
+  },
+  "setData": {
+    "message": "आपका डेटा"
+  },
+  "exportData": {
+    "message": "निर्यात"
+  },
+  "importData": {
+    "message": "आयात"
+  },
+  "importDone": {
+    "message": "आयात हो गया।"
+  },
+  "importBad": {
+    "message": "वह फ़ाइल पढ़ी नहीं जा सकी।"
+  },
+  "privacyNote": {
+    "message": "न खाता, न ट्रैकिंग। आपके काम आपके पास रहते हैं।"
+  },
+  "shortcutHint": {
+    "message": "$1 से खोलें"
+  },
+  "whisperTitle": {
+    "message": "आप यहाँ इसके लिए आए थे"
+  },
+  "whisperMore": {
+    "message": "+$1 और"
+  },
+  "whisperGotIt": {
+    "message": "ठीक है"
+  },
+  "whisperMute": {
+    "message": "इस साइट पर नहीं"
+  },
+  "ctxRemember": {
+    "message": "इस साइट के लिए “%s” याद रखें"
+  }
+}

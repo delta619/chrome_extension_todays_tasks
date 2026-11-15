@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "Tugas muncul di situs tempat Anda mengerjakannya. Pengingat lembut tentang tujuan Anda datang. Privat, tanpa akun."
+  },
+  "tabHere": {
+    "message": "Di sini"
+  },
+  "tabEverywhere": {
+    "message": "Semua"
+  },
+  "inputPlaceholder": {
+    "message": "Apa yang ingin Anda lakukan di sini?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@situs dan tugas, mis. @github tinjau PR"
+  },
+  "emptyHere": {
+    "message": "Tidak ada yang menunggu di sini. Nikmati halamannya."
+  },
+  "allDoneHere": {
+    "message": "Semua selesai di sini. Kerja bagus."
+  },
+  "emptyEverywhere": {
+    "message": "Tidak ada tugas di mana pun. Pikiran lega."
+  },
+  "noSite": {
+    "message": "Halaman ini tidak bisa menyimpan tugas. Berikut semua yang lain."
+  },
+  "doneToday": {
+    "message": "Selesai hari ini"
+  },
+  "tuckedAway": {
+    "message": "Bukan hari ini"
+  },
+  "actAdd": {
+    "message": "Tambah"
+  },
+  "actFirst": {
+    "message": "Kerjakan ini dulu"
+  },
+  "actLater": {
+    "message": "Bukan hari ini"
+  },
+  "actBringBack": {
+    "message": "Kembalikan"
+  },
+  "actDelete": {
+    "message": "Hapus"
+  },
+  "actEdit": {
+    "message": "Ubah"
+  },
+  "actOpenSite": {
+    "message": "Buka $1"
+  },
+  "toastRemoved": {
+    "message": "Dihapus."
+  },
+  "toastLater": {
+    "message": "Disimpan sampai besok."
+  },
+  "toastSavedFor": {
+    "message": "Disimpan untuk $1."
+  },
+  "undo": {
+    "message": "Urungkan"
+  },
+  "settings": {
+    "message": "Pengaturan"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "setWhisper": {
+    "message": "Ingatkan saat saya tiba"
+  },
+  "setWhisperHelp": {
+    "message": "Kartu kecil menampilkan tugas saat Anda membuka situs. Kartu ini tidak pernah membaca halaman."
+  },
+  "mutedOn": {
+    "message": "Senyap di:"
+  },
+  "setSync": {
+    "message": "Sinkronkan dengan Google Drive"
+  },
+  "setSyncHelp": {
+    "message": "Disimpan di folder tersembunyi yang hanya bisa dibuka ekstensi ini."
+  },
+  "syncOff": {
+    "message": "Tersimpan di perangkat ini"
+  },
+  "syncOn": {
+    "message": "Tersinkron"
+  },
+  "syncing": {
+    "message": "Menyinkronkan…"
+  },
+  "syncOffline": {
+    "message": "Offline. Akan sinkron saat kembali."
+  },
+  "syncError": {
+    "message": "Sinkronisasi dijeda. Tugas Anda aman di sini."
+  },
+  "setTheme": {
+    "message": "Tema"
+  },
+  "themeAuto": {
+    "message": "Otomatis"
+  },
+  "themeLight": {
+    "message": "Terang"
+  },
+  "themeDark": {
+    "message": "Gelap"
+  },
+  "setTextSize": {
+    "message": "Ukuran teks"
+  },
+  "setData": {
+    "message": "Data Anda"
+  },
+  "exportData": {
+    "message": "Ekspor"
+  },
+  "importData": {
+    "message": "Impor"
+  },
+  "importDone": {
+    "message": "Diimpor."
+  },
+  "importBad": {
+    "message": "File itu tidak bisa dibaca."
+  },
+  "privacyNote": {
+    "message": "Tanpa akun. Tanpa pelacakan. Tugas tetap bersama Anda."
+  },
+  "shortcutHint": {
+    "message": "Buka dengan $1"
+  },
+  "whisperTitle": {
+    "message": "Anda ke sini untuk"
+  },
+  "whisperMore": {
+    "message": "+$1 lagi"
+  },
+  "whisperGotIt": {
+    "message": "Mengerti"
+  },
+  "whisperMute": {
+    "message": "Jangan di situs ini"
+  },
+  "ctxRemember": {
+    "message": "Ingat “%s” untuk situs ini"
+  }
+}

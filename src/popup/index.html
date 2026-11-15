@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Todays tasks</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <div class="where">
+                <span id="avatar" class="avatar" aria-hidden="true"></span>
+                <span id="site_name" class="site-name"></span>
+            </div>
+            <div class="tabs" role="tablist">
+                <button id="tab_here" role="tab" data-i18n="tabHere"></button>
+                <button id="tab_all" role="tab" data-i18n="tabEverywhere"></button>
+            </div>
+            <button id="settings_btn" class="icon-btn" data-i18n-title="settings"></button>
+        </header>
+
+        <form id="add_form" autocomplete="off">
+            <input id="new_task" type="text" enterkeyhint="done">
+            <button id="add_btn" type="submit" class="icon-btn add" data-i18n-title="actAdd"></button>
+        </form>
+
+        <p id="notice" class="notice" hidden></p>
+        <main id="list"></main>
+
+        <div id="toast" class="toast" role="status" hidden>
+            <span id="toast_text"></span>
+            <button id="toast_undo" data-i18n="undo"></button>
+        </div>
+
+        <footer>
+            <button id="sync_status" class="sync-status"></button>
+            <span id="shortcut" class="shortcut"></span>
+        </footer>
+
+        <section id="settings" class="settings" hidden>
+            <div class="settings-head">
+                <button id="settings_back" class="icon-btn" data-i18n-title="back"></button>
+                <h2 data-i18n="settings"></h2>
+            </div>
+
+            <div class="setting">
+                <div>
+                    <h3 data-i18n="setWhisper"></h3>
+                    <p data-i18n="setWhisperHelp"></p>
+                </div>
+                <button id="whisper_toggle" class="switch" role="switch" data-i18n-title="setWhisper"></button>
+            </div>
+            <div id="muted" class="chips" hidden></div>
+
+            <div class="setting">
+                <div>
+                    <h3 data-i18n="setSync"></h3>
+                    <p id="sync_help"></p>
+                </div>
+                <button id="sync_toggle" class="switch" role="switch" data-i18n-title="setSync"></button>
+            </div>
+
+            <div class="setting">
+                <h3 data-i18n="setTheme"></h3>
+                <div id="theme_choice" class="choice">
+                    <button data-value="auto" data-i18n="themeAuto"></button>
+                    <button data-value="light" data-i18n="themeLight"></button>
+                    <button data-value="dark" data-i18n="themeDark"></button>
+                </div>
+            </div>
+
+            <div class="setting">
+                <h3 data-i18n="setTextSize"></h3>
+                <div id="size_choice" class="choice">
+                    <button data-value="s" class="size-s">A</button>
+                    <button data-value="m" class="size-m">A</button>
+                    <button data-value="l" class="size-l">A</button>
+                </div>
+            </div>
+
+            <div class="setting">
+                <h3 data-i18n="setData"></h3>
+                <div class="choice">
+                    <button id="export_btn" data-i18n="exportData"></button>
+                    <button id="import_btn" data-i18n="importData"></button>
+                    <input id="import_file" type="file" accept="application/json,.json" hidden>
+                </div>
+            </div>
+
+            <p class="promise" data-i18n="privacyNote"></p>
+        </section>
+    </div>
+    <script type="module" src="popup.js"></script>
+</body>
+
+</html>

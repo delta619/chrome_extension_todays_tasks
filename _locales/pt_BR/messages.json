@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "Suas tarefas aparecem no site onde você as faz. Um lembrete gentil do motivo da visita. Privado e sem conta."
+  },
+  "tabHere": {
+    "message": "Aqui"
+  },
+  "tabEverywhere": {
+    "message": "Tudo"
+  },
+  "inputPlaceholder": {
+    "message": "O que você veio fazer aqui?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@site e uma tarefa, ex.: @github revisar PR"
+  },
+  "emptyHere": {
+    "message": "Nada pendente aqui. Aproveite a página."
+  },
+  "allDoneHere": {
+    "message": "Tudo feito aqui. Muito bem."
+  },
+  "emptyEverywhere": {
+    "message": "Nenhuma tarefa em lugar nenhum. Mente leve."
+  },
+  "noSite": {
+    "message": "Esta página não pode guardar tarefas. Aqui está todo o resto."
+  },
+  "doneToday": {
+    "message": "Feito hoje"
+  },
+  "tuckedAway": {
+    "message": "Hoje não"
+  },
+  "actAdd": {
+    "message": "Adicionar"
+  },
+  "actFirst": {
+    "message": "Fazer isto primeiro"
+  },
+  "actLater": {
+    "message": "Hoje não"
+  },
+  "actBringBack": {
+    "message": "Trazer de volta"
+  },
+  "actDelete": {
+    "message": "Remover"
+  },
+  "actEdit": {
+    "message": "Editar"
+  },
+  "actOpenSite": {
+    "message": "Abrir $1"
+  },
+  "toastRemoved": {
+    "message": "Removida."
+  },
+  "toastLater": {
+    "message": "Guardada até amanhã."
+  },
+  "toastSavedFor": {
+    "message": "Salva para $1."
+  },
+  "undo": {
+    "message": "Desfazer"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "setWhisper": {
+    "message": "Lembrar ao chegar"
+  },
+  "setWhisperHelp": {
+    "message": "Um pequeno cartão mostra suas tarefas ao abrir um site. Ele nunca lê a página."
+  },
+  "mutedOn": {
+    "message": "Em silêncio em:"
+  },
+  "setSync": {
+    "message": "Sincronizar com o Google Drive"
+  },
+  "setSyncHelp": {
+    "message": "Fica em uma pasta oculta que só esta extensão pode abrir."
+  },
+  "syncOff": {
+    "message": "Salvo neste dispositivo"
+  },
+  "syncOn": {
+    "message": "Sincronizado"
+  },
+  "syncing": {
+    "message": "Sincronizando…"
+  },
+  "syncOffline": {
+    "message": "Offline. Sincroniza quando você voltar."
+  },
+  "syncError": {
+    "message": "Sincronização pausada. Suas tarefas estão seguras aqui."
+  },
+  "setTheme": {
+    "message": "Tema"
+  },
+  "themeAuto": {
+    "message": "Auto"
+  },
+  "themeLight": {
+    "message": "Claro"
+  },
+  "themeDark": {
+    "message": "Escuro"
+  },
+  "setTextSize": {
+    "message": "Tamanho do texto"
+  },
+  "setData": {
+    "message": "Seus dados"
+  },
+  "exportData": {
+    "message": "Exportar"
+  },
+  "importData": {
+    "message": "Importar"
+  },
+  "importDone": {
+    "message": "Importado."
+  },
+  "importBad": {
+    "message": "Não foi possível ler esse arquivo."
+  },
+  "privacyNote": {
+    "message": "Sem conta. Sem rastreamento. Suas tarefas ficam com você."
+  },
+  "shortcutHint": {
+    "message": "Abrir com $1"
+  },
+  "whisperTitle": {
+    "message": "Você veio aqui para"
+  },
+  "whisperMore": {
+    "message": "+$1 mais"
+  },
+  "whisperGotIt": {
+    "message": "Entendi"
+  },
+  "whisperMute": {
+    "message": "Não neste site"
+  },
+  "ctxRemember": {
+    "message": "Lembrar “%s” para este site"
+  }
+}

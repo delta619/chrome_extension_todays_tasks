@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "할 일이 그 일을 하는 사이트에서 나타납니다. 왜 왔는지 부드럽게 알려 줍니다. 계정 없이 안전하게."
+  },
+  "tabHere": {
+    "message": "여기"
+  },
+  "tabEverywhere": {
+    "message": "전체"
+  },
+  "inputPlaceholder": {
+    "message": "여기서 무엇을 하려고 했나요?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@사이트 와 할 일, 예: @github PR 검토"
+  },
+  "emptyHere": {
+    "message": "여기엔 할 일이 없어요. 편하게 둘러보세요."
+  },
+  "allDoneHere": {
+    "message": "여기는 다 끝났어요. 잘했어요."
+  },
+  "emptyEverywhere": {
+    "message": "어디에도 할 일이 없어요. 홀가분하네요."
+  },
+  "noSite": {
+    "message": "이 페이지에는 할 일을 둘 수 없어요. 나머지는 여기 있어요."
+  },
+  "doneToday": {
+    "message": "오늘 완료"
+  },
+  "tuckedAway": {
+    "message": "오늘은 아님"
+  },
+  "actAdd": {
+    "message": "추가"
+  },
+  "actFirst": {
+    "message": "이것부터 하기"
+  },
+  "actLater": {
+    "message": "오늘은 아님"
+  },
+  "actBringBack": {
+    "message": "다시 가져오기"
+  },
+  "actDelete": {
+    "message": "삭제"
+  },
+  "actEdit": {
+    "message": "편집"
+  },
+  "actOpenSite": {
+    "message": "$1 열기"
+  },
+  "toastRemoved": {
+    "message": "삭제했어요."
+  },
+  "toastLater": {
+    "message": "내일까지 넣어 둘게요."
+  },
+  "toastSavedFor": {
+    "message": "$1에 저장했어요."
+  },
+  "undo": {
+    "message": "실행 취소"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "setWhisper": {
+    "message": "사이트에 오면 알려 주기"
+  },
+  "setWhisperHelp": {
+    "message": "사이트를 열면 작은 카드로 할 일을 보여 줍니다. 페이지 내용은 읽지 않습니다."
+  },
+  "mutedOn": {
+    "message": "알림 끈 사이트:"
+  },
+  "setSync": {
+    "message": "Google 드라이브와 동기화"
+  },
+  "setSyncHelp": {
+    "message": "이 확장 프로그램만 열 수 있는 숨김 폴더에 보관됩니다."
+  },
+  "syncOff": {
+    "message": "이 기기에 저장됨"
+  },
+  "syncOn": {
+    "message": "동기화됨"
+  },
+  "syncing": {
+    "message": "동기화 중…"
+  },
+  "syncOffline": {
+    "message": "오프라인. 연결되면 동기화합니다."
+  },
+  "syncError": {
+    "message": "동기화가 잠시 멈췄어요. 할 일은 여기 안전하게 있어요."
+  },
+  "setTheme": {
+    "message": "테마"
+  },
+  "themeAuto": {
+    "message": "자동"
+  },
+  "themeLight": {
+    "message": "밝게"
+  },
+  "themeDark": {
+    "message": "어둡게"
+  },
+  "setTextSize": {
+    "message": "글자 크기"
+  },
+  "setData": {
+    "message": "내 데이터"
+  },
+  "exportData": {
+    "message": "내보내기"
+  },
+  "importData": {
+    "message": "가져오기"
+  },
+  "importDone": {
+    "message": "가져왔어요."
+  },
+  "importBad": {
+    "message": "그 파일을 읽을 수 없어요."
+  },
+  "privacyNote": {
+    "message": "계정도 추적도 없습니다. 할 일은 내 곁에만."
+  },
+  "shortcutHint": {
+    "message": "$1 로 열기"
+  },
+  "whisperTitle": {
+    "message": "여기 온 이유"
+  },
+  "whisperMore": {
+    "message": "외 $1개"
+  },
+  "whisperGotIt": {
+    "message": "알겠어요"
+  },
+  "whisperMute": {
+    "message": "이 사이트에서는 끄기"
+  },
+  "ctxRemember": {
+    "message": "이 사이트 할 일로 “%s” 기억하기"
+  }
+}

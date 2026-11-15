@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "Deine Aufgaben erscheinen auf der Seite, auf der du sie erledigst. Eine sanfte Erinnerung. Privat, ohne Konto."
+  },
+  "tabHere": {
+    "message": "Hier"
+  },
+  "tabEverywhere": {
+    "message": "Überall"
+  },
+  "inputPlaceholder": {
+    "message": "Was wolltest du hier erledigen?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@Seite und Aufgabe, z. B. @github PR prüfen"
+  },
+  "emptyHere": {
+    "message": "Hier wartet nichts. Viel Freude mit der Seite."
+  },
+  "allDoneHere": {
+    "message": "Hier ist alles erledigt. Gut gemacht."
+  },
+  "emptyEverywhere": {
+    "message": "Nirgends Aufgaben. Kopf frei."
+  },
+  "noSite": {
+    "message": "Diese Seite kann keine Aufgaben speichern. Hier ist alles andere."
+  },
+  "doneToday": {
+    "message": "Heute erledigt"
+  },
+  "tuckedAway": {
+    "message": "Nicht heute"
+  },
+  "actAdd": {
+    "message": "Hinzufügen"
+  },
+  "actFirst": {
+    "message": "Das zuerst"
+  },
+  "actLater": {
+    "message": "Nicht heute"
+  },
+  "actBringBack": {
+    "message": "Zurückholen"
+  },
+  "actDelete": {
+    "message": "Entfernen"
+  },
+  "actEdit": {
+    "message": "Bearbeiten"
+  },
+  "actOpenSite": {
+    "message": "$1 öffnen"
+  },
+  "toastRemoved": {
+    "message": "Entfernt."
+  },
+  "toastLater": {
+    "message": "Bis morgen beiseitegelegt."
+  },
+  "toastSavedFor": {
+    "message": "Für $1 gespeichert."
+  },
+  "undo": {
+    "message": "Rückgängig"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "setWhisper": {
+    "message": "Beim Öffnen erinnern"
+  },
+  "setWhisperHelp": {
+    "message": "Eine kleine Karte zeigt deine Aufgaben, wenn du eine Seite öffnest. Sie liest die Seite nie."
+  },
+  "mutedOn": {
+    "message": "Stumm auf:"
+  },
+  "setSync": {
+    "message": "Mit Google Drive synchronisieren"
+  },
+  "setSyncHelp": {
+    "message": "Liegt in einem versteckten Ordner, den nur diese Erweiterung öffnen kann."
+  },
+  "syncOff": {
+    "message": "Auf diesem Gerät gespeichert"
+  },
+  "syncOn": {
+    "message": "Synchronisiert"
+  },
+  "syncing": {
+    "message": "Synchronisiere…"
+  },
+  "syncOffline": {
+    "message": "Offline. Synchronisiert, sobald du zurück bist."
+  },
+  "syncError": {
+    "message": "Synchronisierung pausiert. Deine Aufgaben sind hier sicher."
+  },
+  "setTheme": {
+    "message": "Design"
+  },
+  "themeAuto": {
+    "message": "Auto"
+  },
+  "themeLight": {
+    "message": "Hell"
+  },
+  "themeDark": {
+    "message": "Dunkel"
+  },
+  "setTextSize": {
+    "message": "Textgröße"
+  },
+  "setData": {
+    "message": "Deine Daten"
+  },
+  "exportData": {
+    "message": "Exportieren"
+  },
+  "importData": {
+    "message": "Importieren"
+  },
+  "importDone": {
+    "message": "Importiert."
+  },
+  "importBad": {
+    "message": "Diese Datei konnte nicht gelesen werden."
+  },
+  "privacyNote": {
+    "message": "Kein Konto. Kein Tracking. Deine Aufgaben bleiben bei dir."
+  },
+  "shortcutHint": {
+    "message": "Öffnen mit $1"
+  },
+  "whisperTitle": {
+    "message": "Du bist hier wegen"
+  },
+  "whisperMore": {
+    "message": "+$1 weitere"
+  },
+  "whisperGotIt": {
+    "message": "Alles klar"
+  },
+  "whisperMute": {
+    "message": "Nicht auf dieser Seite"
+  },
+  "ctxRemember": {
+    "message": "„%s“ für diese Seite merken"
+  }
+}

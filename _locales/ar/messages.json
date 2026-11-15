@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "مهامك تظهر في الموقع الذي تنجزها فيه. تذكير لطيف بسبب مجيئك. خاص وبدون حساب."
+  },
+  "tabHere": {
+    "message": "هنا"
+  },
+  "tabEverywhere": {
+    "message": "الكل"
+  },
+  "inputPlaceholder": {
+    "message": "ماذا جئت لتفعل هنا؟"
+  },
+  "inputPlaceholderAll": {
+    "message": "@الموقع ثم المهمة، مثل @github مراجعة الطلب"
+  },
+  "emptyHere": {
+    "message": "لا شيء بانتظارك هنا. استمتع بالصفحة."
+  },
+  "allDoneHere": {
+    "message": "اكتمل كل شيء هنا. أحسنت."
+  },
+  "emptyEverywhere": {
+    "message": "لا مهام في أي مكان. ذهن صافٍ."
+  },
+  "noSite": {
+    "message": "لا يمكن حفظ المهام في هذه الصفحة. إليك كل ما عداها."
+  },
+  "doneToday": {
+    "message": "أُنجز اليوم"
+  },
+  "tuckedAway": {
+    "message": "ليس اليوم"
+  },
+  "actAdd": {
+    "message": "إضافة"
+  },
+  "actFirst": {
+    "message": "ابدأ بهذه"
+  },
+  "actLater": {
+    "message": "ليس اليوم"
+  },
+  "actBringBack": {
+    "message": "إعادة"
+  },
+  "actDelete": {
+    "message": "إزالة"
+  },
+  "actEdit": {
+    "message": "تعديل"
+  },
+  "actOpenSite": {
+    "message": "فتح $1"
+  },
+  "toastRemoved": {
+    "message": "تمت الإزالة."
+  },
+  "toastLater": {
+    "message": "أُجّلت إلى الغد."
+  },
+  "toastSavedFor": {
+    "message": "حُفظت لموقع $1."
+  },
+  "undo": {
+    "message": "تراجع"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "back": {
+    "message": "رجوع"
+  },
+  "setWhisper": {
+    "message": "ذكّرني عند الوصول"
+  },
+  "setWhisperHelp": {
+    "message": "بطاقة صغيرة تعرض مهامك عند فتح الموقع. لا تقرأ محتوى الصفحة أبدًا."
+  },
+  "mutedOn": {
+    "message": "صامت في:"
+  },
+  "setSync": {
+    "message": "المزامنة مع Google Drive"
+  },
+  "setSyncHelp": {
+    "message": "تُحفظ في مجلد مخفي لا يفتحه إلا هذا الامتداد."
+  },
+  "syncOff": {
+    "message": "محفوظ على هذا الجهاز"
+  },
+  "syncOn": {
+    "message": "تمت المزامنة"
+  },
+  "syncing": {
+    "message": "جارٍ المزامنة…"
+  },
+  "syncOffline": {
+    "message": "غير متصل. ستتم المزامنة عند عودتك."
+  },
+  "syncError": {
+    "message": "المزامنة متوقفة مؤقتًا. مهامك بأمان هنا."
+  },
+  "setTheme": {
+    "message": "المظهر"
+  },
+  "themeAuto": {
+    "message": "تلقائي"
+  },
+  "themeLight": {
+    "message": "فاتح"
+  },
+  "themeDark": {
+    "message": "داكن"
+  },
+  "setTextSize": {
+    "message": "حجم النص"
+  },
+  "setData": {
+    "message": "بياناتك"
+  },
+  "exportData": {
+    "message": "تصدير"
+  },
+  "importData": {
+    "message": "استيراد"
+  },
+  "importDone": {
+    "message": "تم الاستيراد."
+  },
+  "importBad": {
+    "message": "تعذّرت قراءة هذا الملف."
+  },
+  "privacyNote": {
+    "message": "بلا حساب وبلا تتبّع. مهامك تبقى معك."
+  },
+  "shortcutHint": {
+    "message": "افتح بـ $1"
+  },
+  "whisperTitle": {
+    "message": "جئت إلى هنا من أجل"
+  },
+  "whisperMore": {
+    "message": "+$1 أخرى"
+  },
+  "whisperGotIt": {
+    "message": "فهمت"
+  },
+  "whisperMute": {
+    "message": "ليس في هذا الموقع"
+  },
+  "ctxRemember": {
+    "message": "تذكّر «%s» لهذا الموقع"
+  }
+}

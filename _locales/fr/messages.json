@@ -1,0 +1,158 @@
+{
+  "extName": {
+    "message": "Todays tasks"
+  },
+  "extDescription": {
+    "message": "Vos tâches apparaissent sur le site où vous les faites. Un rappel discret de votre intention. Privé, sans compte."
+  },
+  "tabHere": {
+    "message": "Ici"
+  },
+  "tabEverywhere": {
+    "message": "Partout"
+  },
+  "inputPlaceholder": {
+    "message": "Qu'êtes-vous venu faire ici ?"
+  },
+  "inputPlaceholderAll": {
+    "message": "@site et une tâche, ex. @github relire la PR"
+  },
+  "emptyHere": {
+    "message": "Rien en attente ici. Profitez de la page."
+  },
+  "allDoneHere": {
+    "message": "Tout est fait ici. Bien joué."
+  },
+  "emptyEverywhere": {
+    "message": "Aucune tâche nulle part. L'esprit libre."
+  },
+  "noSite": {
+    "message": "Cette page ne peut pas contenir de tâches. Voici tout le reste."
+  },
+  "doneToday": {
+    "message": "Fait aujourd'hui"
+  },
+  "tuckedAway": {
+    "message": "Pas aujourd'hui"
+  },
+  "actAdd": {
+    "message": "Ajouter"
+  },
+  "actFirst": {
+    "message": "Faire ceci d'abord"
+  },
+  "actLater": {
+    "message": "Pas aujourd'hui"
+  },
+  "actBringBack": {
+    "message": "Remettre"
+  },
+  "actDelete": {
+    "message": "Retirer"
+  },
+  "actEdit": {
+    "message": "Modifier"
+  },
+  "actOpenSite": {
+    "message": "Ouvrir $1"
+  },
+  "toastRemoved": {
+    "message": "Retirée."
+  },
+  "toastLater": {
+    "message": "Mise de côté jusqu'à demain."
+  },
+  "toastSavedFor": {
+    "message": "Enregistrée pour $1."
+  },
+  "undo": {
+    "message": "Annuler"
+  },
+  "settings": {
+    "message": "Réglages"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "setWhisper": {
+    "message": "Me le rappeler à l'arrivée"
+  },
+  "setWhisperHelp": {
+    "message": "Une petite carte affiche vos tâches à l'ouverture d'un site. Elle ne lit jamais la page."
+  },
+  "mutedOn": {
+    "message": "Silencieux sur :"
+  },
+  "setSync": {
+    "message": "Synchroniser avec Google Drive"
+  },
+  "setSyncHelp": {
+    "message": "Conservé dans un dossier caché que seule cette extension peut ouvrir."
+  },
+  "syncOff": {
+    "message": "Enregistré sur cet appareil"
+  },
+  "syncOn": {
+    "message": "Synchronisé"
+  },
+  "syncing": {
+    "message": "Synchronisation…"
+  },
+  "syncOffline": {
+    "message": "Hors ligne. Synchronisation au retour."
+  },
+  "syncError": {
+    "message": "Synchronisation en pause. Vos tâches sont en sécurité ici."
+  },
+  "setTheme": {
+    "message": "Thème"
+  },
+  "themeAuto": {
+    "message": "Auto"
+  },
+  "themeLight": {
+    "message": "Clair"
+  },
+  "themeDark": {
+    "message": "Sombre"
+  },
+  "setTextSize": {
+    "message": "Taille du texte"
+  },
+  "setData": {
+    "message": "Vos données"
+  },
+  "exportData": {
+    "message": "Exporter"
+  },
+  "importData": {
+    "message": "Importer"
+  },
+  "importDone": {
+    "message": "Importé."
+  },
+  "importBad": {
+    "message": "Ce fichier n'a pas pu être lu."
+  },
+  "privacyNote": {
+    "message": "Sans compte. Sans pistage. Vos tâches restent chez vous."
+  },
+  "shortcutHint": {
+    "message": "Ouvrir avec $1"
+  },
+  "whisperTitle": {
+    "message": "Vous êtes venu pour"
+  },
+  "whisperMore": {
+    "message": "+$1 de plus"
+  },
+  "whisperGotIt": {
+    "message": "Compris"
+  },
+  "whisperMute": {
+    "message": "Pas sur ce site"
+  },
+  "ctxRemember": {
+    "message": "Retenir « %s » pour ce site"
+  }
+}

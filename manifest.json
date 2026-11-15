@@ -1,15 +1,28 @@
 {
   "manifest_version": 3,
   "name": "Todays tasks [dev]",
-  "description": "Per-site to-do lists that keep you focused. Tasks on YouTube stay on YouTube, Figma tasks stay on Figma. One click, zero noise.",
+  "description": "__MSG_extDescription__",
+  "version": "2.0.0",
+  "default_locale": "en",
+  "minimum_chrome_version": "116",
   "permissions": [
     "storage",
     "tabs",
-    "identity"
+    "identity",
+    "contextMenus",
+    "scripting"
   ],
   "host_permissions": [
     "https://www.googleapis.com/*"
   ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
   "icons": {
     "16": "src/images/icon16-dev.png",
     "48": "src/images/icon48-dev.png",
@@ -17,14 +30,23 @@
   },
   "oauth2": {
     "client_id": "191212625078-hvp8d3h4f4irfoqsrumsj36fuu1em6rj.apps.googleusercontent.com",
-    "scopes": ["https://www.googleapis.com/auth/drive.appdata"]
+    "scopes": [
+      "https://www.googleapis.com/auth/drive.appdata"
+    ]
   },
   "action": {
-    "default_popup": "./src/index.html",
+    "default_popup": "src/popup/index.html",
     "default_icon": {
       "16": "src/images/icon16-dev.png",
       "48": "src/images/icon48-dev.png",
       "128": "src/images/icon128-dev.png"
+    }
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+T"
+      }
     }
   }
 }
