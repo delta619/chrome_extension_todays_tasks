@@ -4,6 +4,8 @@ A to-do list that lives on the site where you do the task. Open GitHub and you s
 
 [Chrome Web Store](https://chromewebstore.google.com/detail/todays-tasks/naoadfjjkejkbofeemadehcmbifpcclf)
 
+[Try the interactive preview](https://todays-tasks-preview.vercel.app)
+
 ## Why
 
 You open a tab to do one thing, and twenty minutes later you've forgotten what it was. A to-do app in another tab doesn't help, because the reminder is somewhere you aren't. Todays tasks puts each task on the site it belongs to, so the reminder is right where you need it. It was built for ADHD brains first, and it's kind to anyone who gets pulled off course.
